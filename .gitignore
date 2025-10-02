@@ -1,0 +1,15 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# dbt
+target/
+dbt_modules/
+logs/
+
+# OS
+.DS_Store
