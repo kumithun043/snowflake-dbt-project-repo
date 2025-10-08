@@ -1,0 +1,13 @@
+my_project:
+  outputs:
+    dev:
+      account: vqnmdzc-lj25049
+      database: SFPRACTICE
+      password: Nothing@123456
+      role: ACCOUNTADMIN
+      schema: s
+      threads: 1
+      type: snowflake
+      user: mithun043
+      warehouse: COMPUTE_WH
+  target: dev

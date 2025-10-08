@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: sap
+    database: SFPRACTICE
+    schema: RAW
+    tables:      
+      - name: inv1
+      - name: oinv

@@ -1,0 +1,1 @@
+select * from s_sale.clear_sr 

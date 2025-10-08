@@ -4,7 +4,7 @@
   "features": {
     "ghcr.io/devcontainers/features/git:1": {}
   },
-  "postCreateCommand": "pip install dbt-snowflake",
+  "postCreateCommand": "pip install dbt-snowflake pandas snowflake-connector-python",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -12,5 +12,14 @@
         "ms-python.vscode-pylance"
       ]
     }
+  },
+
+   "containerEnv": {
+    "SNOW_USER": "mithun043",
+    "SNOW_PWD": "Nothing@123456",
+    "SNOW_ACCOUNT": "vqnmdzc-lj25049",
+    "SNOW_WAREHOUSE": "COMPUTE_WH",
+    "SNOW_DATABASE": "SFPRACTICE",
+    "SNOW_SCHEMA": "RAW"
   }
 }
